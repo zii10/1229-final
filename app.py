@@ -22,6 +22,7 @@ def handle_refresh():
 
 with gr.Blocks(title="AI 社團活動報名系統") as demo:
     gr.Markdown("# AI 社團活動報名系統")
+    gr.Markdown("使用說明：請輸入姓名與想報名的社團及人數（例如：我想報名吉他社，我們 2 個人），系統會自動協助登記。")
 
     with gr.Tab("報名"):
         name_input = gr.Textbox(label="姓名", placeholder="請輸入您的姓名")
