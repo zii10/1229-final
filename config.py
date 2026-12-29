@@ -1,4 +1,4 @@
-CLUBS = ["吉他社", "熱舞社", "攝影社"]
+CLUBS = ["吉他社", "熱舞社", "攝影社", "動漫社"]
 MAX_CAPACITY = 20
 MIN_PEOPLE = 1
 MAX_PEOPLE = 5
