@@ -55,7 +55,7 @@ def register_club(
         return f"{club}只剩 {remaining} 個名額。"
 
     reg_id = repository.insert_registration(clean_name, club, count, db_path)
-    return f"已報名{club}，共 {count} 人，報名編號 {reg_id}。"
+    return f"已報名{club}，共 {count} 人，報名編號 {reg_id}。活動前一天會寄提醒信。"
 
 
 def get_quota_table(db_path: Optional[str] = None) -> List[List]:
